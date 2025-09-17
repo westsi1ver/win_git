@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>여행 추천 사이트</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@3.4.1/dist/tailwind.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-blue-50 min-h-screen flex flex-col">
+    <!-- 헤더 -->
+    <header class="bg-white shadow flex items-center justify-between px-8 py-4">
+      <h1 class="text-2xl font-bold text-blue-700">여행 추천</h1>
+      <nav class="flex gap-6">
+        <a href="#" class="text-blue-600 hover:underline">홈</a>
+        <a href="#destinations" class="text-blue-600 hover:underline"
+          >추천 여행지</a
+        >
+        <a href="#about" class="text-blue-600 hover:underline">소개</a>
+      </nav>
+    </header>
+
+    <!-- 메인 컨텐츠 -->
+    <main class="flex-1 flex flex-col items-center justify-center px-4 py-8">
+      <section
+        class="w-full max-w-4xl flex flex-col md:flex-row gap-8 items-center"
+      >
+        <!-- 여행지 리스트 -->
+        <div class="flex-1 flex flex-col gap-6" id="destinations">
+          <h2 class="text-xl font-semibold text-blue-800 mb-2">인기 여행지</h2>
+          <div class="flex flex-col gap-4">
+            <div class="flex items-center bg-white rounded-lg shadow p-4 gap-4">
+              <img
+                src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=facearea&w=96&q=80"
+                alt="제주도"
+                class="w-24 h-24 rounded-lg object-cover"
+              />
+              <div>
+                <h3 class="text-lg font-bold">제주도</h3>
+                <p class="text-gray-600">
+                  아름다운 자연과 맛있는 음식이 가득한 섬
+                </p>
+              </div>
+            </div>
+            <div class="flex items-center bg-white rounded-lg shadow p-4 gap-4">
+              <img
+                src="https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=facearea&w=96&q=80"
+                alt="서울"
+                class="w-24 h-24 rounded-lg object-cover"
+              />
+              <div>
+                <h3 class="text-lg font-bold">서울</h3>
+                <p class="text-gray-600">
+                  역사와 현대가 공존하는 대한민국의 수도
+                </p>
+              </div>
+            </div>
+            <div class="flex items-center bg-white rounded-lg shadow p-4 gap-4">
+              <img
+                src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=facearea&w=96&q=80"
+                alt="부산"
+                class="w-24 h-24 rounded-lg object-cover"
+              />
+              <div>
+                <h3 class="text-lg font-bold">부산</h3>
+                <p class="text-gray-600">아름다운 해변과 활기찬 항구 도시</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- 추천 카드 -->
+        <div class="flex-1 flex flex-col gap-6">
+          <h2 class="text-xl font-semibold text-blue-800 mb-2">테마별 추천</h2>
+          <div class="flex flex-col gap-4">
+            <div class="bg-blue-100 rounded-lg p-4 flex flex-col gap-2">
+              <span class="font-semibold text-blue-700">가족 여행</span>
+              <span class="text-gray-700"
+                >아이들과 함께 즐길 수 있는 여행지 추천</span
+              >
+            </div>
+            <div class="bg-blue-100 rounded-lg p-4 flex flex-col gap-2">
+              <span class="font-semibold text-blue-700">커플 여행</span>
+              <span class="text-gray-700">로맨틱한 분위기의 여행지 추천</span>
+            </div>
+            <div class="bg-blue-100 rounded-lg p-4 flex flex-col gap-2">
+              <span class="font-semibold text-blue-700">혼자 여행</span>
+              <span class="text-gray-700"
+                >혼자서도 즐길 수 있는 여행지 추천</span
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 소개 섹션 -->
+    <section id="about" class="bg-white py-8 px-4 flex flex-col items-center">
+      <h2 class="text-xl font-semibold text-blue-800 mb-2">사이트 소개</h2>
+      <p class="text-gray-700 max-w-2xl text-center">
+        이 사이트는 여행을 사랑하는 사람들을 위해 인기 여행지와 테마별 추천
+        여행지를 소개합니다. Tailwind CSS의 flex 레이아웃을 활용하여 반응형으로
+        제작되었습니다.
+      </p>
+    </section>
+
+    <!-- 푸터 -->
+    <footer class="bg-blue-700 text-white text-center py-4 mt-8">
+      &copy; 2025 여행 추천 사이트. All rights reserved.
+    </footer>
+  </body>
+</html>
